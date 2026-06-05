@@ -1,0 +1,6 @@
+interface:
+  display_name: "科技感Banner提示词"
+  short_description: "生成科技活动Banner图像提示词模板"
+  default_prompt: "Use $tech-banner-prompt-generator to create an editable dark tech conference banner prompt from a reference image or brand brief."
+policy:
+  allow_implicit_invocation: true
